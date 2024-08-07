@@ -11,7 +11,7 @@ Welcome to the DC_REST_API wiki!
 
 ## Examples
 
-DELETE datasets:
+**delete** datasets:
 
 	curl -k -X DELETE "https://localhost/dc_rest_api/specimens?username=****&password=******" \
 	-H "Content-Type: application/json" -H "Accept: application/json" \
