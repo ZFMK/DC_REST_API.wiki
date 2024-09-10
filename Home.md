@@ -40,7 +40,7 @@ returns:
 
 ### Read datasets:
 
-	curl -k -X GET "https://localhost/dc_rest_api/specimens?username=****&password=******" \
+	curl -k -X GET "https://localhost/dc_rest_api/specimens?token=b9cxiRFwhFOUOzmdoOKO5ukGyWcl6g8hSnblSiyTPhN-QU-E0MxJVwiWbkE4qsL1c" \
 	-H "Content-Type: application/json" -H "Accept: application/json" \
 	-d '{
 		"CollectionSpecimenIDs": [
@@ -49,21 +49,32 @@ returns:
 		]
 	}'
 
-or
+or with RowGUIDs
 
-	curl -k -X GET "https://localhost/dc_rest_api/specimens?username=*****&password=*******" \
+	curl -k -X GET "https://localhost/dc_rest_api/specimens?token=b9cxiRFwhFOUOzmdoOKO5ukGyWcl6g8hSnblSiyTPhN-QU-E0MxJVwiWbkE4qsL1c" \
 	-H "Content-Type: application/json" -H "Accept: application/json" \
 	-d '{
 		"RowGUIDs": [
 			"49FD423E-F36B-1410-9186-00FFFFFFFFFF",
 			"4BFD423E-F36B-1410-9186-00FFFFFFFFFF"
 		]
+	}'
+or with token in submitted json
+
+	curl -k -X GET "https://localhost/dc_rest_api/specimens" \
+	-H "Content-Type: application/json" -H "Accept: application/json" \
+	-d '{
+		"CollectionSpecimenIDs": [
+			862,
+			863
+		],
+		"token": "b9cxiRFwhFOUOzmdoOKO5ukGyWcl6g8hSnblSiyTPhN-QU-E0MxJVwiWbkE4qsL1c"
 	}'
 
 
 ### Delete datasets:
 
-	curl -k -X DELETE "https://localhost/dc_rest_api/specimens?username=****&password=******" \
+	curl -k -X DELETE "https://localhost/dc_rest_api/specimens?token=b9cxiRFwhFOUOzmdoOKO5ukGyWcl6g8hSnblSiyTPhN-QU-E0MxJVwiWbkE4qsL1c" \
 	-H "Content-Type: application/json" -H "Accept: application/json" \
 	-d '{
 		"CollectionSpecimenIDs": [
@@ -72,9 +83,9 @@ or
 		]
 	}'
 
-or
+or with RowGUIDs
 
-	curl -k -X DELETE "https://localhost/dc_rest_api/specimens?username=*****&password=*******" \
+	curl -k -X DELETE "https://localhost/dc_rest_api/specimens?token=b9cxiRFwhFOUOzmdoOKO5ukGyWcl6g8hSnblSiyTPhN-QU-E0MxJVwiWbkE4qsL1c" \
 	-H "Content-Type: application/json" -H "Accept: application/json" \
 	-d '{
 		"RowGUIDs": [
@@ -83,4 +94,14 @@ or
 		]
 	}'
 
+or with token in submitted json
 
+	curl -k -X DELETE "https://localhost/dc_rest_api/specimens" \
+	-H "Content-Type: application/json" -H "Accept: application/json" \
+	-d '{
+		"RowGUIDs": [
+			"49FD423E-F36B-1410-9186-00FFFFFFFFFF",
+			"4BFD423E-F36B-1410-9186-00FFFFFFFFFF"
+		],
+		"token": "b9cxiRFwhFOUOzmdoOKO5ukGyWcl6g8hSnblSiyTPhN-QU-E0MxJVwiWbkE4qsL1c"
+	}'
