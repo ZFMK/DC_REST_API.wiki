@@ -11,6 +11,29 @@ Welcome to the DC_REST_API wiki!
 
 ## Examples
 
+### Read datasets:
+
+	curl -k -X GET "https://localhost/dc_rest_api/specimens?username=****&password=******" \
+	-H "Content-Type: application/json" -H "Accept: application/json" \
+	-d '{
+		"CollectionSpecimenIDs": [
+			862,
+			863
+		]
+	}'
+
+or
+
+	curl -k -X GET "https://localhost/dc_rest_api/specimens?username=*****&password=*******" \
+	-H "Content-Type: application/json" -H "Accept: application/json" \
+	-d '{
+		"RowGUIDs": [
+			"49FD423E-F36B-1410-9186-00FFFFFFFFFF",
+			"4BFD423E-F36B-1410-9186-00FFFFFFFFFF"
+		]
+	}'
+
+
 ### Delete datasets:
 
 	curl -k -X DELETE "https://localhost/dc_rest_api/specimens?username=****&password=******" \
