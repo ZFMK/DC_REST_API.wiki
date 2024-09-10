@@ -21,6 +21,22 @@ Welcome to the DC_REST_API wiki!
 	}' \
 	| json_pp
 
+returns:
+
+	{
+	   "projects" : [
+	      "DiversityWorkbench"
+	   ],
+	   "roles" : [
+	      "CollectionManager",
+	      "DataManager",
+	      "Editor",
+	      "StorageManager",
+	      "User"
+	   ],
+	   "token" : "b9cxiRFwhFOUOzmdoOKO5ukGyWcl6g8hSnblSiyTPhN-QU-E0MxJVwiWbkE4qsL1c"
+	}
+
 
 ### Read datasets:
 
