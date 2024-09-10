@@ -13,13 +13,13 @@ Welcome to the DC_REST_API wiki!
 
 ### Get token for database authentication. The token could then be used for all subsequent requests:
 
-> curl -k -X POST "https://localhost/dc_rest_api/login" \
-> -H "Content-Type: application/json" -H "Accept: application/json" \
-> -d '{
-> 	"username": "testuser",
-> 	"password": "*******"
-> }' \
-> | json_pp
+	curl -k -X POST "https://localhost/dc_rest_api/login" \
+	-H "Content-Type: application/json" -H "Accept: application/json" \
+	-d '{
+		"username": "testuser",
+		"password": "*******"
+	}' \
+	| json_pp
 
 
 ### Read datasets:
